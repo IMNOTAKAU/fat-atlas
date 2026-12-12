@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "primary-confirmed",
+  "id": "FAT-000007",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "2042d2e79351fd0d39985652cca738728c798771cd265355410aa1e0056ffa9a",
+  "revision": "aeaf549a7d80801df323792d6100db77695ea117",
+  "study": "studies/clocks.fat",
+  "study_sha256": "1dd66873a8985e42b13b2df129d186436dd718073a40dd9714d200bc7ae9aee7",
+  "summary": "Across nine held-out wells, mean absolute error fell by 5.71 minutes versus the training mean. The two largest wells worsened. A post hoc comparison with the training median was inconclusive.",
+  "title": "Does first-hour fluorescence shape improve on a mean forecast of cell-cycle timing?",
+  "topic": "Cell biology"
+}
