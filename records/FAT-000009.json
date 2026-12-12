@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "proxy-both",
+  "id": "FAT-000009",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "bc4fbccf526ef1fb5717d60b34d7756033b40421ea2f41e61f699855b1a35282",
+  "revision": "ef9c4227b7e31c99d6e35b0ce6c7987622f836e4",
+  "study": "studies/speckles.fat",
+  "study_sha256": "9fea68711169e2b0e950d621be6a0268dba4f2fc8a448cf44ad3763cf450e591",
+  "summary": "Across 2,837 cells, measured nuclear surface area lowered mean squared log error by 37.35% versus the two-thirds power of cell volume. It won on all six held-out plates. These data overlap FAT-000006.",
+  "title": "Does nuclear surface area predict speckle volume better than a cell-size proxy?",
+  "topic": "Cell biology"
+}
