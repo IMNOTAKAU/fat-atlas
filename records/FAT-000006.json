@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "bulk-rule",
+  "id": "FAT-000006",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "2fafce13afb2f277a957926607f993c98ca9864d7a286409c656d033350b8a61",
+  "revision": "3a65bbe2c721fdddd53ee77ef6878fcd97e3a750",
+  "study": "studies/scaling.fat",
+  "study_sha256": "8e922095f35cbdcc2f978bd82186917bb37d1d161a61af4d481900afab499699",
+  "summary": "Across 202,847 human cells on 412 plates, 4 of 12 structures favored proportional scaling, 2 favored two-thirds scaling and 6 were unresolved. The rule required at least 7 clear proportional wins.",
+  "title": "Does proportional scaling beat two-thirds scaling for most bulk cell structures?",
+  "topic": "Cell biology"
+}
