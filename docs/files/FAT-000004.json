@@ -1,0 +1,660 @@
+{
+  "release": "sister-timing-1",
+  "results": {
+    "combined-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "combined-small",
+          "combined-medium"
+        ],
+        "id": "combined-both"
+      },
+      "statement": "Both colonies. Adding position and maternal duration together beat the baseline.",
+      "verdict": "contradicted"
+    },
+    "combined-medium": {
+      "metrics": [
+        80.756939,
+        85.539082
+      ],
+      "rule": {
+        "greater": [
+          "medium.base",
+          "medium.both"
+        ],
+        "id": "combined-medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. Adding position and maternal duration together beat the baseline.",
+      "terms": [
+        40378469500000,
+        42769541000000
+      ],
+      "verdict": "contradicted"
+    },
+    "combined-small": {
+      "metrics": [
+        65.788208,
+        77.535892
+      ],
+      "rule": {
+        "greater": [
+          "small.base",
+          "small.both"
+        ],
+        "id": "combined-small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. Adding position and maternal duration together beat the baseline.",
+      "terms": [
+        1027940750000,
+        1211498312500
+      ],
+      "verdict": "contradicted"
+    },
+    "confidence-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "confidence-small",
+          "confidence-medium"
+        ],
+        "id": "confidence-both"
+      },
+      "statement": "Both colonies. The interval for the maternal improvement lies above zero.",
+      "verdict": "inconclusive"
+    },
+    "confidence-medium": {
+      "metrics": [
+        -3.158989,
+        12.754192
+      ],
+      "rule": {
+        "id": "confidence-medium",
+        "interval_above_zero": "memory_gain.medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. The interval for the maternal improvement lies above zero.",
+      "terms": [
+        -3158989,
+        797137
+      ],
+      "verdict": "inconclusive"
+    },
+    "confidence-small": {
+      "metrics": [
+        -8.560835,
+        10.330569
+      ],
+      "rule": {
+        "id": "confidence-small",
+        "interval_above_zero": "memory_gain.small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. The interval for the maternal improvement lies above zero.",
+      "terms": [
+        -1712167,
+        10330569
+      ],
+      "verdict": "inconclusive"
+    },
+    "direction": {
+      "metrics": {
+        "count": 158,
+        "percent": 50,
+        "total": 251
+      },
+      "rule": {
+        "id": "direction",
+        "share_above_pct": [
+          "pooled.correct",
+          "pooled.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "Across both movies the larger nucleus reached breakdown first in more than half of decisive pairs.",
+      "terms": [
+        15800,
+        12550
+      ],
+      "verdict": "supported"
+    },
+    "family-range": {
+      "metrics": [
+        0.570341,
+        0.5
+      ],
+      "rule": {
+        "greater": [
+          "reference.direction.low",
+          0.5
+        ],
+        "id": "family-range",
+        "source": "sisters"
+      },
+      "statement": "The lower end of the family bootstrap interval for that fraction exceeds half.",
+      "terms": [
+        1140682,
+        1000000
+      ],
+      "verdict": "supported"
+    },
+    "grandmother-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "grandmother-small",
+          "grandmother-medium"
+        ],
+        "id": "grandmother-both"
+      },
+      "statement": "Both colonies. Grandmaternal duration improved on the maternal model.",
+      "verdict": "inconclusive"
+    },
+    "grandmother-medium": {
+      "metrics": [
+        null,
+        null
+      ],
+      "rule": {
+        "greater": [
+          "medium.two",
+          "medium.three"
+        ],
+        "id": "grandmother-medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. Grandmaternal duration improved on the maternal model.",
+      "terms": null,
+      "verdict": "inconclusive"
+    },
+    "grandmother-small": {
+      "metrics": [
+        null,
+        null
+      ],
+      "rule": {
+        "greater": [
+          "small.two",
+          "small.three"
+        ],
+        "id": "grandmother-small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. Grandmaternal duration improved on the maternal model.",
+      "terms": null,
+      "verdict": "inconclusive"
+    },
+    "individual-both": {
+      "mixed": true,
+      "rule": {
+        "all_of": [
+          "individual-small",
+          "individual-medium"
+        ],
+        "id": "individual-both"
+      },
+      "statement": "Both colonies. Position differences improved on size alone within pairs.",
+      "verdict": "contradicted"
+    },
+    "individual-medium": {
+      "metrics": [
+        85.064846,
+        83.848553
+      ],
+      "rule": {
+        "greater": [
+          "medium.size",
+          "medium.joint"
+        ],
+        "id": "individual-medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. Position differences improved on size alone within pairs.",
+      "terms": [
+        42532423000000,
+        41924276500000
+      ],
+      "verdict": "supported"
+    },
+    "individual-small": {
+      "metrics": [
+        72.799591,
+        74.139925
+      ],
+      "rule": {
+        "greater": [
+          "small.size",
+          "small.joint"
+        ],
+        "id": "individual-small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. Position differences improved on size alone within pairs.",
+      "terms": [
+        2911983640000,
+        2965597000000
+      ],
+      "verdict": "contradicted"
+    },
+    "memory-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "memory-small",
+          "memory-medium"
+        ],
+        "id": "memory-both"
+      },
+      "statement": "Both colonies. Adding maternal duration reduced pair mean error.",
+      "verdict": "supported"
+    },
+    "memory-medium": {
+      "metrics": [
+        80.756939,
+        76.054575
+      ],
+      "rule": {
+        "greater": [
+          "medium.base",
+          "medium.memory"
+        ],
+        "id": "memory-medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. Adding maternal duration reduced pair mean error.",
+      "terms": [
+        3230277560000,
+        3042183000000
+      ],
+      "verdict": "supported"
+    },
+    "memory-small": {
+      "metrics": [
+        65.788208,
+        63.16872
+      ],
+      "rule": {
+        "greater": [
+          "small.base",
+          "small.memory"
+        ],
+        "id": "memory-small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. Adding maternal duration reduced pair mean error.",
+      "terms": [
+        51397037500,
+        49350562500
+      ],
+      "verdict": "supported"
+    },
+    "middle": {
+      "metrics": {
+        "count": 50,
+        "percent": 50,
+        "total": 76
+      },
+      "rule": {
+        "id": "middle",
+        "share_above_pct": [
+          "pooled.mid.correct",
+          "pooled.mid.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "The larger nucleus led in a majority of decisive pairs from 5% to under 10%.",
+      "terms": [
+        5000,
+        3800
+      ],
+      "verdict": "supported"
+    },
+    "near": {
+      "metrics": {
+        "count": 47,
+        "percent": 50,
+        "total": 99
+      },
+      "rule": {
+        "id": "near",
+        "share_above_pct": [
+          "pooled.near.correct",
+          "pooled.near.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "The larger nucleus led in a majority of decisive pairs below a 5% gap.",
+      "terms": [
+        4700,
+        4950
+      ],
+      "verdict": "contradicted"
+    },
+    "order-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "order-small",
+          "order-medium"
+        ],
+        "id": "order-both"
+      },
+      "statement": "Both colonies. The larger nucleus reached breakdown first in a majority of decisive pairs.",
+      "verdict": "supported"
+    },
+    "order-medium": {
+      "metrics": {
+        "count": 85,
+        "percent": 50,
+        "total": 137
+      },
+      "rule": {
+        "id": "order-medium",
+        "share_above_pct": [
+          "medium.correct",
+          "medium.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "Medium colony. The larger nucleus reached breakdown first in a majority of decisive pairs.",
+      "terms": [
+        8500,
+        6850
+      ],
+      "verdict": "supported"
+    },
+    "order-small": {
+      "metrics": {
+        "count": 73,
+        "percent": 50,
+        "total": 114
+      },
+      "rule": {
+        "id": "order-small",
+        "share_above_pct": [
+          "small.correct",
+          "small.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "Small colony. The larger nucleus reached breakdown first in a majority of decisive pairs.",
+      "terms": [
+        7300,
+        5700
+      ],
+      "verdict": "supported"
+    },
+    "place-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "place-small",
+          "place-medium"
+        ],
+        "id": "place-both"
+      },
+      "statement": "Both colonies. Position outperformed maternal duration for pair mean timing.",
+      "verdict": "contradicted"
+    },
+    "place-medium": {
+      "metrics": [
+        76.054575,
+        89.142815
+      ],
+      "rule": {
+        "greater": [
+          "medium.memory",
+          "medium.place"
+        ],
+        "id": "place-medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. Position outperformed maternal duration for pair mean timing.",
+      "terms": [
+        608436600000,
+        713142520000
+      ],
+      "verdict": "contradicted"
+    },
+    "place-small": {
+      "metrics": [
+        63.16872,
+        72.930872
+      ],
+      "rule": {
+        "greater": [
+          "small.memory",
+          "small.place"
+        ],
+        "id": "place-small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. Position outperformed maternal duration for pair mean timing.",
+      "terms": [
+        98701125000,
+        113954487500
+      ],
+      "verdict": "contradicted"
+    },
+    "simultaneous": {
+      "metrics": {
+        "count": 122,
+        "percent": 50,
+        "total": 187
+      },
+      "rule": {
+        "id": "simultaneous",
+        "share_above_pct": [
+          "pooled.same.correct",
+          "pooled.same.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "The direction also exceeds half when both sisters formed in the same frame.",
+      "terms": [
+        12200,
+        9350
+      ],
+      "verdict": "supported"
+    },
+    "size-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "size-small",
+          "size-medium"
+        ],
+        "id": "size-both"
+      },
+      "statement": "Both colonies. Volume gap reduced timing error versus predicting a tie.",
+      "verdict": "supported"
+    },
+    "size-medium": {
+      "metrics": [
+        94.130435,
+        85.064846
+      ],
+      "rule": {
+        "greater": [
+          "medium.zero",
+          "medium.size"
+        ],
+        "id": "size-medium",
+        "source": "sisters"
+      },
+      "statement": "Medium colony. Volume gap reduced timing error versus predicting a tie.",
+      "terms": [
+        9413043500000,
+        8506484600000
+      ],
+      "verdict": "supported"
+    },
+    "size-small": {
+      "metrics": [
+        84.788136,
+        72.799591
+      ],
+      "rule": {
+        "greater": [
+          "small.zero",
+          "small.size"
+        ],
+        "id": "size-small",
+        "source": "sisters"
+      },
+      "statement": "Small colony. Volume gap reduced timing error versus predicting a tie.",
+      "terms": [
+        10598517000000,
+        9099948875000
+      ],
+      "verdict": "supported"
+    },
+    "wide": {
+      "metrics": {
+        "count": 61,
+        "percent": 50,
+        "total": 76
+      },
+      "rule": {
+        "id": "wide",
+        "share_above_pct": [
+          "pooled.wide.correct",
+          "pooled.wide.decisive",
+          50
+        ],
+        "source": "sisters"
+      },
+      "statement": "The larger nucleus led in a majority of decisive pairs at or above a 10% gap.",
+      "terms": [
+        6100,
+        3800
+      ],
+      "verdict": "supported"
+    }
+  },
+  "sources": [
+    {
+      "assumptions": [
+        "Two movies of one cell background form the discovery set. Only complete annotated sisters with a common one-hour frame enter.",
+        "The endpoint is the onset of nuclear envelope breakdown. Direction excludes ties. Size bins are exploratory.",
+        "MAE is in minutes. Each colony is scored using coefficients from the other. Family resampling conditions on both movies."
+      ],
+      "files": {
+        "metrics.json": "778bdc3f8281deedeb97005560594c78f18d44e5c30e6c6f9a6d85a97ff37693"
+      },
+      "id": "sisters",
+      "kind": "snapshot",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12221235/"
+    }
+  ],
+  "studies": {
+    "sisters": {
+      "families": 168,
+      "flow": {
+        "complete_tracks": 783,
+        "missing_frame": 1,
+        "one_complete": 249,
+        "paired": 257
+      },
+      "medium": {
+        "base": 80.756939,
+        "both": 85.539082,
+        "correct": 85,
+        "decisive": 137,
+        "grandmaternal_n": 3,
+        "joint": 83.848553,
+        "maternal_n": 52,
+        "memory": 76.054575,
+        "place": 89.142815,
+        "size": 85.064846,
+        "three": null,
+        "total": 138,
+        "two": null,
+        "zero": 94.130435
+      },
+      "memory_gain": {
+        "medium": [
+          -3.158989,
+          12.754192
+        ],
+        "small": [
+          -8.560835,
+          10.330569
+        ]
+      },
+      "pooled": {
+        "correct": 158,
+        "decisive": 251,
+        "fixed_mae": 78.955963,
+        "mid": {
+          "correct": 50,
+          "decisive": 76,
+          "total": 78
+        },
+        "near": {
+          "correct": 47,
+          "decisive": 99,
+          "total": 101
+        },
+        "same": {
+          "correct": 122,
+          "decisive": 187,
+          "total": 190
+        },
+        "ties": 5,
+        "total": 256,
+        "volume_ties": 0,
+        "wide": {
+          "correct": 61,
+          "decisive": 76,
+          "total": 77
+        }
+      },
+      "raw_sha256": "d345fabde17cc2ff965d4c58341ccddb16b75de34dfeb1ffd72e70f8b83be0c1",
+      "reference": {
+        "direction": {
+          "estimate": 0.629482,
+          "high": 0.688001,
+          "low": 0.570341
+        },
+        "mean_abs_minutes": {
+          "estimate": 89.824219,
+          "high": 99.521508,
+          "low": 80.749877
+        },
+        "minutes_per_point": {
+          "estimate": 6.196287,
+          "high": 7.642678,
+          "low": 4.730371
+        }
+      },
+      "small": {
+        "base": 65.788208,
+        "both": 77.535892,
+        "correct": 73,
+        "decisive": 114,
+        "grandmaternal_n": 1,
+        "joint": 74.139925,
+        "maternal_n": 56,
+        "memory": 63.16872,
+        "place": 72.930872,
+        "size": 72.799591,
+        "three": null,
+        "total": 118,
+        "two": null,
+        "zero": 84.788136
+      }
+    }
+  },
+  "study_sha256": "c75674081dac510b19eb97ce2808d0b6e243a0d4207be00acf716bfa4f114744",
+  "version": 2,
+  "withdrawn": []
+}

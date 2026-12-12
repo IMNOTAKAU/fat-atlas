@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "order-both",
+  "id": "FAT-000004",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "1c84493a884d32510793874251d9c0697068671ca454ba26a601ec495bd93b63",
+  "revision": "aa61e09aa4ea4ef75d32a3a81a3b91614776060f",
+  "study": "studies/sisters.fat",
+  "study_sha256": "c75674081dac510b19eb97ce2808d0b6e243a0d4207be00acf716bfa4f114744",
+  "summary": "Measured one hour after both nuclei formed, the larger nucleus reached breakdown first in 73 of 114 and 85 of 137 decisive pairs. These two human stem cell colonies form a single discovery sample.",
+  "title": "Does the sister with the larger nucleus reach breakdown first more often in both colonies?",
+  "topic": "Cell biology"
+}
