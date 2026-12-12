@@ -1,0 +1,1034 @@
+{
+  "release": "0.3.0",
+  "results": {
+    "itp-aca-2009-f": {
+      "metrics": {
+        "logrank_z": 2.8195631307822557,
+        "p_value": 0.004808907050517359
+      },
+      "rule": {
+        "id": "itp-aca-2009-f",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f"
+      },
+      "statement": "Female mice, C2009 — survival favors acarbose in the site-stratified comparison.",
+      "terms": [
+        28195631307822557,
+        4808907050517359,
+        1000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-f-all-sites": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-f-tjl",
+          "itp-aca-2009-f-um",
+          "itp-aca-2009-f-ut"
+        ],
+        "id": "itp-aca-2009-f-all-sites"
+      },
+      "statement": "Female mice, C2009 — all three individual site tests support longer survival.",
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-f-omit-tjl": {
+      "metrics": {
+        "logrank_z": 2.648458061948462,
+        "p_value": 0.008085988110546557
+      },
+      "rule": {
+        "id": "itp-aca-2009-f-omit-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f.leave_one_site_out.tjl"
+      },
+      "statement": "Female mice, C2009 — survival still favors acarbose after excluding TJL.",
+      "terms": [
+        1324229030974231,
+        8085988110546557,
+        1000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-f-omit-um": {
+      "metrics": {
+        "logrank_z": 2.347933965210948,
+        "p_value": 0.018877867807810568
+      },
+      "rule": {
+        "id": "itp-aca-2009-f-omit-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f.leave_one_site_out.um"
+      },
+      "statement": "Female mice, C2009 — survival still favors acarbose after excluding UM.",
+      "terms": [
+        586983491302737,
+        2359733475976321,
+        125000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-f-omit-ut": {
+      "metrics": {
+        "logrank_z": 1.8931511327576807,
+        "p_value": 0.05833777388974835
+      },
+      "rule": {
+        "id": "itp-aca-2009-f-omit-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f.leave_one_site_out.ut"
+      },
+      "statement": "Female mice, C2009 — survival still favors acarbose after excluding UT.",
+      "terms": [
+        18931511327576807,
+        1166755477794967,
+        20000000000000000
+      ],
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-f-robust": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-f",
+          "itp-aca-2009-f-omit-tjl",
+          "itp-aca-2009-f-omit-um",
+          "itp-aca-2009-f-omit-ut"
+        ],
+        "id": "itp-aca-2009-f-robust"
+      },
+      "statement": "Female mice, C2009 — the pooled finding survives every single-site exclusion.",
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-f-tjl": {
+      "metrics": {
+        "logrank_z": 1.0862807680020912,
+        "p_value": 0.2773547930248459
+      },
+      "rule": {
+        "id": "itp-aca-2009-f-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f-tjl"
+      },
+      "statement": "Female mice, C2009 — survival favors acarbose at TJL.",
+      "terms": [
+        678925480001307,
+        2773547930248459,
+        10000000000000000
+      ],
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-f-um": {
+      "metrics": {
+        "logrank_z": 1.5680011391065538,
+        "p_value": 0.1168808665082541
+      },
+      "rule": {
+        "id": "itp-aca-2009-f-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f-um"
+      },
+      "statement": "Female mice, C2009 — survival favors acarbose at UM.",
+      "terms": [
+        7840005695532769,
+        1168808665082541,
+        10000000000000000
+      ],
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-f-ut": {
+      "metrics": {
+        "logrank_z": 2.17722434481199,
+        "p_value": 0.029463832744592147
+      },
+      "rule": {
+        "id": "itp-aca-2009-f-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-f-ut"
+      },
+      "statement": "Female mice, C2009 — survival favors acarbose at UT.",
+      "terms": [
+        217722434481199,
+        29463832744592147,
+        1000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m": {
+      "metrics": {
+        "logrank_z": 6.795250086732381,
+        "p_value": 1.0812479866019729e-11
+      },
+      "rule": {
+        "id": "itp-aca-2009-m",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m"
+      },
+      "statement": "Male mice, C2009 — survival favors acarbose in the site-stratified comparison.",
+      "terms": [
+        6795250086732381,
+        10812479866019729,
+        1000000000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m-all-sites": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-m-tjl",
+          "itp-aca-2009-m-um",
+          "itp-aca-2009-m-ut"
+        ],
+        "id": "itp-aca-2009-m-all-sites"
+      },
+      "statement": "Male mice, C2009 — all three individual site tests support longer survival.",
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-m-omit-tjl": {
+      "metrics": {
+        "logrank_z": 5.832623119338053,
+        "p_value": 5.456271621296964e-09
+      },
+      "rule": {
+        "id": "itp-aca-2009-m-omit-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m.leave_one_site_out.tjl"
+      },
+      "statement": "Male mice, C2009 — survival still favors acarbose after excluding TJL.",
+      "terms": [
+        5832623119338053,
+        1364067905324241,
+        250000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m-omit-um": {
+      "metrics": {
+        "logrank_z": 6.943225879090921,
+        "p_value": 3.832458872624112e-12
+      },
+      "rule": {
+        "id": "itp-aca-2009-m-omit-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m.leave_one_site_out.um"
+      },
+      "statement": "Male mice, C2009 — survival still favors acarbose after excluding UM.",
+      "terms": [
+        6943225879090921,
+        239528679539007,
+        62500000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m-omit-ut": {
+      "metrics": {
+        "logrank_z": 3.9181171530113343,
+        "p_value": 8.924333257667613e-05
+      },
+      "rule": {
+        "id": "itp-aca-2009-m-omit-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m.leave_one_site_out.ut"
+      },
+      "statement": "Male mice, C2009 — survival still favors acarbose after excluding UT.",
+      "terms": [
+        39181171530113343,
+        8924333257667613,
+        100000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m-robust": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-m",
+          "itp-aca-2009-m-omit-tjl",
+          "itp-aca-2009-m-omit-um",
+          "itp-aca-2009-m-omit-ut"
+        ],
+        "id": "itp-aca-2009-m-robust"
+      },
+      "statement": "Male mice, C2009 — the pooled finding survives every single-site exclusion.",
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m-tjl": {
+      "metrics": {
+        "logrank_z": 3.5573771059226296,
+        "p_value": 0.00037457624424589277
+      },
+      "rule": {
+        "id": "itp-aca-2009-m-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m-tjl"
+      },
+      "statement": "Male mice, C2009 — survival favors acarbose at TJL.",
+      "terms": [
+        4446721382403287,
+        37457624424589277,
+        100000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2009-m-um": {
+      "metrics": {
+        "logrank_z": 1.9445328723875517,
+        "p_value": 0.051831225320958726
+      },
+      "rule": {
+        "id": "itp-aca-2009-m-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m-um"
+      },
+      "statement": "Male mice, C2009 — survival favors acarbose at UM.",
+      "terms": [
+        19445328723875517,
+        25915612660479363,
+        500000000000000000
+      ],
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2009-m-ut": {
+      "metrics": {
+        "logrank_z": 6.417815894653224,
+        "p_value": 1.3824329269168537e-10
+      },
+      "rule": {
+        "id": "itp-aca-2009-m-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2009-m-ut"
+      },
+      "statement": "Male mice, C2009 — survival favors acarbose at UT.",
+      "terms": [
+        802226986831653,
+        13824329269168537,
+        100000000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-f": {
+      "metrics": {
+        "logrank_z": 2.9984336234948343,
+        "p_value": 0.0027137126162638516
+      },
+      "rule": {
+        "id": "itp-aca-2013-f",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f"
+      },
+      "statement": "Female mice, C2013 — survival favors acarbose in the site-stratified comparison.",
+      "terms": [
+        29984336234948343,
+        6784281540659629,
+        2500000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-f-all-sites": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2013-f-tjl",
+          "itp-aca-2013-f-um",
+          "itp-aca-2013-f-ut"
+        ],
+        "id": "itp-aca-2013-f-all-sites"
+      },
+      "statement": "Female mice, C2013 — all three individual site tests support longer survival.",
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2013-f-omit-tjl": {
+      "metrics": {
+        "logrank_z": 2.974947752970422,
+        "p_value": 0.0029303845313996355
+      },
+      "rule": {
+        "id": "itp-aca-2013-f-omit-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f.leave_one_site_out.tjl"
+      },
+      "statement": "Female mice, C2013 — survival still favors acarbose after excluding TJL.",
+      "terms": [
+        1487473876485211,
+        5860769062799271,
+        2000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-f-omit-um": {
+      "metrics": {
+        "logrank_z": 2.3495654236414123,
+        "p_value": 0.018795340749334095
+      },
+      "rule": {
+        "id": "itp-aca-2013-f-omit-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f.leave_one_site_out.um"
+      },
+      "statement": "Female mice, C2013 — survival still favors acarbose after excluding UM.",
+      "terms": [
+        23495654236414123,
+        3759068149866819,
+        200000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-f-omit-ut": {
+      "metrics": {
+        "logrank_z": 2.0177432097598387,
+        "p_value": 0.04361801215091434
+      },
+      "rule": {
+        "id": "itp-aca-2013-f-omit-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f.leave_one_site_out.ut"
+      },
+      "statement": "Female mice, C2013 — survival still favors acarbose after excluding UT.",
+      "terms": [
+        20177432097598387,
+        2180900607545717,
+        50000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-f-robust": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2013-f",
+          "itp-aca-2013-f-omit-tjl",
+          "itp-aca-2013-f-omit-um",
+          "itp-aca-2013-f-omit-ut"
+        ],
+        "id": "itp-aca-2013-f-robust"
+      },
+      "statement": "Female mice, C2013 — the pooled finding survives every single-site exclusion.",
+      "verdict": "supported"
+    },
+    "itp-aca-2013-f-tjl": {
+      "metrics": {
+        "logrank_z": 0.9853404940277033,
+        "p_value": 0.3244568483360258
+      },
+      "rule": {
+        "id": "itp-aca-2013-f-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f-tjl"
+      },
+      "statement": "Female mice, C2013 — survival favors acarbose at TJL.",
+      "terms": [
+        9853404940277033,
+        1622284241680129,
+        5000000000000000
+      ],
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2013-f-um": {
+      "metrics": {
+        "logrank_z": 1.8735373277058378,
+        "p_value": 0.060994223199652586
+      },
+      "rule": {
+        "id": "itp-aca-2013-f-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f-um"
+      },
+      "statement": "Female mice, C2013 — survival favors acarbose at UM.",
+      "terms": [
+        9367686638529189,
+        30497111599826293,
+        500000000000000000
+      ],
+      "verdict": "inconclusive"
+    },
+    "itp-aca-2013-f-ut": {
+      "metrics": {
+        "logrank_z": 2.3281307012113057,
+        "p_value": 0.019905164523631502
+      },
+      "rule": {
+        "id": "itp-aca-2013-f-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-f-ut"
+      },
+      "statement": "Female mice, C2013 — survival favors acarbose at UT.",
+      "terms": [
+        23281307012113057,
+        9952582261815751,
+        500000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m": {
+      "metrics": {
+        "logrank_z": 5.80460905306796,
+        "p_value": 6.45163588716075e-09
+      },
+      "rule": {
+        "id": "itp-aca-2013-m",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m"
+      },
+      "statement": "Male mice, C2013 — survival favors acarbose in the site-stratified comparison.",
+      "terms": [
+        145115226326699,
+        25806543548643,
+        4000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-all-sites": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2013-m-tjl",
+          "itp-aca-2013-m-um",
+          "itp-aca-2013-m-ut"
+        ],
+        "id": "itp-aca-2013-m-all-sites"
+      },
+      "statement": "Male mice, C2013 — all three individual site tests support longer survival.",
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-omit-tjl": {
+      "metrics": {
+        "logrank_z": 4.1643800403781395,
+        "p_value": 3.121997184241479e-05
+      },
+      "rule": {
+        "id": "itp-aca-2013-m-omit-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m.leave_one_site_out.tjl"
+      },
+      "statement": "Male mice, C2013 — survival still favors acarbose after excluding TJL.",
+      "terms": [
+        8328760080756279,
+        3121997184241479,
+        100000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-omit-um": {
+      "metrics": {
+        "logrank_z": 5.132668924303059,
+        "p_value": 2.8566214367102773e-07
+      },
+      "rule": {
+        "id": "itp-aca-2013-m-omit-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m.leave_one_site_out.um"
+      },
+      "statement": "Male mice, C2013 — survival still favors acarbose after excluding UM.",
+      "terms": [
+        5132668924303059,
+        28566214367102773,
+        100000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-omit-ut": {
+      "metrics": {
+        "logrank_z": 4.911572076769494,
+        "p_value": 9.034906351517659e-07
+      },
+      "rule": {
+        "id": "itp-aca-2013-m-omit-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m.leave_one_site_out.ut"
+      },
+      "statement": "Male mice, C2013 — survival still favors acarbose after excluding UT.",
+      "terms": [
+        2455786038384747,
+        9034906351517659,
+        10000000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-robust": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2013-m",
+          "itp-aca-2013-m-omit-tjl",
+          "itp-aca-2013-m-omit-um",
+          "itp-aca-2013-m-omit-ut"
+        ],
+        "id": "itp-aca-2013-m-robust"
+      },
+      "statement": "Male mice, C2013 — the pooled finding survives every single-site exclusion.",
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-tjl": {
+      "metrics": {
+        "logrank_z": 4.144283049187432,
+        "p_value": 3.408784970233994e-05
+      },
+      "rule": {
+        "id": "itp-aca-2013-m-tjl",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m-tjl"
+      },
+      "statement": "Male mice, C2013 — survival favors acarbose at TJL.",
+      "terms": [
+        518035381148429,
+        1704392485116997,
+        50000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-um": {
+      "metrics": {
+        "logrank_z": 2.7586043945274117,
+        "p_value": 0.005804876081691958
+      },
+      "rule": {
+        "id": "itp-aca-2013-m-um",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m-um"
+      },
+      "statement": "Male mice, C2013 — survival favors acarbose at UM.",
+      "terms": [
+        27586043945274117,
+        2902438040845979,
+        500000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-aca-2013-m-ut": {
+      "metrics": {
+        "logrank_z": 3.120907040964598,
+        "p_value": 0.0018029493800368354
+      },
+      "rule": {
+        "id": "itp-aca-2013-m-ut",
+        "source": "longevity",
+        "survival": "comparisons.itp-aca-2013-m-ut"
+      },
+      "statement": "Male mice, C2013 — survival favors acarbose at UT.",
+      "terms": [
+        1560453520482299,
+        9014746900184177,
+        5000000000000000000
+      ],
+      "verdict": "supported"
+    },
+    "itp-both-sexes": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-m-both",
+          "itp-f-both"
+        ],
+        "id": "itp-both-sexes"
+      },
+      "statement": "Both sex-specific pooled tests support longer survival in both cohorts.",
+      "verdict": "supported"
+    },
+    "itp-f-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-f",
+          "itp-aca-2013-f"
+        ],
+        "id": "itp-f-both"
+      },
+      "statement": "Female mice — the two pooled cohort tests both support longer survival.",
+      "verdict": "supported"
+    },
+    "itp-f-robust": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-f-robust",
+          "itp-aca-2013-f-robust"
+        ],
+        "id": "itp-f-robust"
+      },
+      "statement": "Female mice — support survives every single-site exclusion in both cohorts.",
+      "verdict": "inconclusive"
+    },
+    "itp-m-both": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-m",
+          "itp-aca-2013-m"
+        ],
+        "id": "itp-m-both"
+      },
+      "statement": "Male mice — the two pooled cohort tests both support longer survival.",
+      "verdict": "supported"
+    },
+    "itp-m-robust": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "itp-aca-2009-m-robust",
+          "itp-aca-2013-m-robust"
+        ],
+        "id": "itp-m-robust"
+      },
+      "statement": "Male mice — support survives every single-site exclusion in both cohorts.",
+      "verdict": "supported"
+    }
+  },
+  "sources": [
+    {
+      "assumptions": [
+        "Right censoring is non-informative within each arm and site. Arms use contemporaneous controls.",
+        "Survival support requires a favorable log-rank direction and nominal two-sided p < 0.05. Comparisons overlap and are exploratory.",
+        "Mouse study cohorts differed in starting age. Agreement across years is evidence of consistency in these cohorts."
+      ],
+      "files": {
+        "metrics.json": "a3f6c0d4d6ee942607362a34549ba7b83da25ec08f32b72ed0132e275c7fc188"
+      },
+      "id": "longevity",
+      "kind": "snapshot",
+      "url": "https://phenome.jax.org/projects/ITP1"
+    }
+  ],
+  "studies": {
+    "longevity": {
+      "censored": 96,
+      "comparisons": {
+        "itp-aca-2009-f": {
+          "cohort": 2009,
+          "control_events": 242,
+          "control_median": 891,
+          "control_n": 280,
+          "delta_pct": 5.3872053872053876,
+          "leave_one_site_out": {
+            "tjl": {
+              "logrank_z": 2.648458061948462,
+              "p_value": 0.008085988110546557,
+              "strata": 2
+            },
+            "um": {
+              "logrank_z": 2.347933965210948,
+              "p_value": 0.018877867807810568,
+              "strata": 2
+            },
+            "ut": {
+              "logrank_z": 1.8931511327576807,
+              "p_value": 0.05833777388974835,
+              "strata": 2
+            }
+          },
+          "logrank_z": 2.8195631307822557,
+          "p_value": 0.004808907050517359,
+          "robust_to_site_removal": false,
+          "sex": "f",
+          "site": "all",
+          "sites_supported": 1,
+          "strata": 3,
+          "strongest_site": "ut",
+          "treated_events": 132,
+          "treated_median": 939,
+          "treated_n": 136
+        },
+        "itp-aca-2009-f-tjl": {
+          "cohort": 2009,
+          "control_events": 60,
+          "control_median": 908,
+          "control_n": 96,
+          "delta_pct": 0.3303964757709251,
+          "logrank_z": 1.0862807680020912,
+          "p_value": 0.2773547930248459,
+          "sex": "f",
+          "site": "tjl",
+          "treated_events": 48,
+          "treated_median": 911,
+          "treated_n": 48
+        },
+        "itp-aca-2009-f-um": {
+          "cohort": 2009,
+          "control_events": 90,
+          "control_median": 887,
+          "control_n": 92,
+          "delta_pct": 6.989853438556933,
+          "logrank_z": 1.5680011391065538,
+          "p_value": 0.1168808665082541,
+          "sex": "f",
+          "site": "um",
+          "treated_events": 43,
+          "treated_median": 949,
+          "treated_n": 44
+        },
+        "itp-aca-2009-f-ut": {
+          "cohort": 2009,
+          "control_events": 92,
+          "control_median": 864,
+          "control_n": 92,
+          "delta_pct": 9.027777777777779,
+          "logrank_z": 2.17722434481199,
+          "p_value": 0.029463832744592147,
+          "sex": "f",
+          "site": "ut",
+          "treated_events": 41,
+          "treated_median": 942,
+          "treated_n": 44
+        },
+        "itp-aca-2009-m": {
+          "cohort": 2009,
+          "control_events": 295,
+          "control_median": 807,
+          "control_n": 300,
+          "delta_pct": 21.933085501858734,
+          "leave_one_site_out": {
+            "tjl": {
+              "logrank_z": 5.832623119338053,
+              "p_value": 5.456271621296964e-09,
+              "strata": 2
+            },
+            "um": {
+              "logrank_z": 6.943225879090921,
+              "p_value": 3.832458872624112e-12,
+              "strata": 2
+            },
+            "ut": {
+              "logrank_z": 3.9181171530113343,
+              "p_value": 8.924333257667613e-05,
+              "strata": 2
+            }
+          },
+          "logrank_z": 6.795250086732381,
+          "p_value": 1.0812479866019729e-11,
+          "robust_to_site_removal": true,
+          "sex": "m",
+          "site": "all",
+          "sites_supported": 2,
+          "strata": 3,
+          "strongest_site": "ut",
+          "treated_events": 150,
+          "treated_median": 984,
+          "treated_n": 156
+        },
+        "itp-aca-2009-m-tjl": {
+          "cohort": 2009,
+          "control_events": 101,
+          "control_median": 807,
+          "control_n": 102,
+          "delta_pct": 20.69392812887237,
+          "logrank_z": 3.5573771059226296,
+          "p_value": 0.00037457624424589277,
+          "sex": "m",
+          "site": "tjl",
+          "treated_events": 54,
+          "treated_median": 974,
+          "treated_n": 54
+        },
+        "itp-aca-2009-m-um": {
+          "cohort": 2009,
+          "control_events": 95,
+          "control_median": 925,
+          "control_n": 99,
+          "delta_pct": 8.0,
+          "logrank_z": 1.9445328723875517,
+          "p_value": 0.051831225320958726,
+          "sex": "m",
+          "site": "um",
+          "treated_events": 48,
+          "treated_median": 999,
+          "treated_n": 51
+        },
+        "itp-aca-2009-m-ut": {
+          "cohort": 2009,
+          "control_events": 99,
+          "control_median": 704,
+          "control_n": 99,
+          "delta_pct": 39.34659090909091,
+          "logrank_z": 6.417815894653224,
+          "p_value": 1.3824329269168537e-10,
+          "sex": "m",
+          "site": "ut",
+          "treated_events": 48,
+          "treated_median": 981,
+          "treated_n": 51
+        },
+        "itp-aca-2013-f": {
+          "cohort": 2013,
+          "control_events": 287,
+          "control_median": 889,
+          "control_n": 288,
+          "delta_pct": 4.949381327334083,
+          "leave_one_site_out": {
+            "tjl": {
+              "logrank_z": 2.974947752970422,
+              "p_value": 0.0029303845313996355,
+              "strata": 2
+            },
+            "um": {
+              "logrank_z": 2.3495654236414123,
+              "p_value": 0.018795340749334095,
+              "strata": 2
+            },
+            "ut": {
+              "logrank_z": 2.0177432097598387,
+              "p_value": 0.04361801215091434,
+              "strata": 2
+            }
+          },
+          "logrank_z": 2.9984336234948343,
+          "p_value": 0.0027137126162638516,
+          "robust_to_site_removal": true,
+          "sex": "f",
+          "site": "all",
+          "sites_supported": 1,
+          "strata": 3,
+          "strongest_site": "ut",
+          "treated_events": 142,
+          "treated_median": 933,
+          "treated_n": 144
+        },
+        "itp-aca-2013-f-tjl": {
+          "cohort": 2013,
+          "control_events": 96,
+          "control_median": 888,
+          "control_n": 96,
+          "delta_pct": 4.054054054054054,
+          "logrank_z": 0.9853404940277033,
+          "p_value": 0.3244568483360258,
+          "sex": "f",
+          "site": "tjl",
+          "treated_events": 48,
+          "treated_median": 924,
+          "treated_n": 48
+        },
+        "itp-aca-2013-f-um": {
+          "cohort": 2013,
+          "control_events": 95,
+          "control_median": 870,
+          "control_n": 96,
+          "delta_pct": 3.103448275862069,
+          "logrank_z": 1.8735373277058378,
+          "p_value": 0.060994223199652586,
+          "sex": "f",
+          "site": "um",
+          "treated_events": 46,
+          "treated_median": 897,
+          "treated_n": 48
+        },
+        "itp-aca-2013-f-ut": {
+          "cohort": 2013,
+          "control_events": 96,
+          "control_median": 895,
+          "control_n": 96,
+          "delta_pct": 4.245810055865922,
+          "logrank_z": 2.3281307012113057,
+          "p_value": 0.019905164523631502,
+          "sex": "f",
+          "site": "ut",
+          "treated_events": 48,
+          "treated_median": 933,
+          "treated_n": 48
+        },
+        "itp-aca-2013-m": {
+          "cohort": 2013,
+          "control_events": 273,
+          "control_median": 832,
+          "control_n": 312,
+          "delta_pct": 17.1875,
+          "leave_one_site_out": {
+            "tjl": {
+              "logrank_z": 4.1643800403781395,
+              "p_value": 3.121997184241479e-05,
+              "strata": 2
+            },
+            "um": {
+              "logrank_z": 5.132668924303059,
+              "p_value": 2.8566214367102773e-07,
+              "strata": 2
+            },
+            "ut": {
+              "logrank_z": 4.911572076769494,
+              "p_value": 9.034906351517659e-07,
+              "strata": 2
+            }
+          },
+          "logrank_z": 5.80460905306796,
+          "p_value": 6.45163588716075e-09,
+          "robust_to_site_removal": true,
+          "sex": "m",
+          "site": "all",
+          "sites_supported": 3,
+          "strata": 3,
+          "strongest_site": "tjl",
+          "treated_events": 161,
+          "treated_median": 975,
+          "treated_n": 162
+        },
+        "itp-aca-2013-m-tjl": {
+          "cohort": 2013,
+          "control_events": 96,
+          "control_median": 806,
+          "control_n": 102,
+          "delta_pct": 19.975186104218363,
+          "logrank_z": 4.144283049187432,
+          "p_value": 3.408784970233994e-05,
+          "sex": "m",
+          "site": "tjl",
+          "treated_events": 53,
+          "treated_median": 967,
+          "treated_n": 54
+        },
+        "itp-aca-2013-m-um": {
+          "cohort": 2013,
+          "control_events": 75,
+          "control_median": 921,
+          "control_n": 108,
+          "delta_pct": 11.074918566775244,
+          "logrank_z": 2.7586043945274117,
+          "p_value": 0.005804876081691958,
+          "sex": "m",
+          "site": "um",
+          "treated_events": 54,
+          "treated_median": 1023,
+          "treated_n": 54
+        },
+        "itp-aca-2013-m-ut": {
+          "cohort": 2013,
+          "control_events": 102,
+          "control_median": 807,
+          "control_n": 102,
+          "delta_pct": 13.135068153655514,
+          "logrank_z": 3.120907040964598,
+          "p_value": 0.0018029493800368354,
+          "sex": "m",
+          "site": "ut",
+          "treated_events": 54,
+          "treated_median": 913,
+          "treated_n": 54
+        }
+      },
+      "events": 1682,
+      "raw_sha256": {
+        "c2009.csv": "7e56b32849783c0f0225ded8e4c108b6d61cf5c3441ae1dda24883e60b764ba2",
+        "c2013.csv": "f8b7a9945b3ca1745d7404bfb289d76cdfd7cec2722c4f537cf8959ca7a1b49c"
+      },
+      "sources": [
+        {
+          "arm": "ACA",
+          "cohort": 2009,
+          "file": "c2009.csv",
+          "paper": "https://pubmed.ncbi.nlm.nih.gov/24245565/",
+          "sha256": "7e56b32849783c0f0225ded8e4c108b6d61cf5c3441ae1dda24883e60b764ba2",
+          "workbook_id": 798
+        },
+        {
+          "arm": "ACA_mid",
+          "cohort": 2013,
+          "file": "c2013.csv",
+          "paper": "https://pubmed.ncbi.nlm.nih.gov/30688027/",
+          "sha256": "f8b7a9945b3ca1745d7404bfb289d76cdfd7cec2722c4f537cf8959ca7a1b49c",
+          "workbook_id": 762
+        }
+      ],
+      "subjects": 1778
+    }
+  },
+  "study_sha256": "8aa363a128cb47d551067632c5beff3023f169b9d4ee2528cd522c43cea25557",
+  "version": 2,
+  "withdrawn": []
+}

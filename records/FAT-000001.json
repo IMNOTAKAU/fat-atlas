@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "rp-gain",
+  "id": "FAT-000001",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "93d2eeb0250a89c76ebf0b231707d9b07a42d46442a7733b5ecbfd3639743376",
+  "revision": "70f61481080abe5b64343b76e1ffe9d3fadc1bf0",
+  "study": "studies/cancer.fat",
+  "study_sha256": "25eaa3a5742acf3d410dffde44d19ef240b7a3978b9d5b6663a2a7d04d605268",
+  "summary": "42 of 97 effects replicated by direction and significance. The two-feature predictor had lower average loss, but its estimated advantage spans zero.",
+  "title": "Can original results predict which cancer findings replicate?",
+  "topic": "Cancer biology"
+}

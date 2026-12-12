@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "itp-both-sexes",
+  "id": "FAT-000002",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "40d29060cdd2660aa09a7a860dbb83c0806c5a884c715224be8247d81ba0d4da",
+  "revision": "70f61481080abe5b64343b76e1ffe9d3fadc1bf0",
+  "study": "studies/longevity.fat",
+  "study_sha256": "8aa363a128cb47d551067632c5beff3023f169b9d4ee2528cd522c43cea25557",
+  "summary": "All four pooled comparisons favored acarbose in 1,778 mice. Leaving out Texas made the 2009 female result inconclusive.",
+  "title": "Did acarbose extend mouse survival in both sexes?",
+  "topic": "Longevity"
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fat Atlas · Biological findings</title>
+<meta name="description" content="Search biological claims, inspect their evidence and reproduce a pinned Fat report.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="atlas.js"></script></head>
+<body>
+<header><nav><a class="brand" href="./"><img width="33" height="33" src="mark.svg">Fat Atlas</a>
+<div><a href="./">Findings</a><a href="index.json" download="fat-atlas.json">Download index ↓</a><a href="https://github.com/IMNOTAKAU/fat-atlas">GitHub ↗</a></div>
+<a class="action" href="https://github.com/IMNOTAKAU/fat/blob/main/docs/projects.md">Submit a finding <span>↗</span></a></nav></header>
+<main><section id="intro">
+<div class="eyebrow"><i></i> Open research registry</div>
+<h1>Fat Atlas</h1>
+<p>Explore biological findings, trace the evidence behind each claim and reproduce the results yourself.</p>
+<svg id="art" viewBox="0 0 410 222"></svg>
+</section>
+<section id="catalog">
+<div class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
+<input id="query" type="search" placeholder="Search claims, topics, authors or IDs" autocomplete="off"><select id="category"><option value="">All topics</option></select></div>
+<div class="filters"><div id="pills"></div><small id="count"></small></div>
+<div id="results">Fetching the index…</div></section>
+<section id="detail" hidden></section>
+</main>
+<footer><div><b>Fat : Biology :: Lean : Mathematics</b><a href="https://github.com/IMNOTAKAU/fat">Get Fat ↗</a><a href="https://github.com/IMNOTAKAU/fat-atlas#evidence">Verification guide ↗</a></div></footer>
+</body></html>

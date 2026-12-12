@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "both-years",
+  "id": "FAT-000003",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "b4e19bddcd363bdd0b0dea50edb843d1c3e404af04f704d93927574d9b3ed8a6",
+  "revision": "70f61481080abe5b64343b76e1ffe9d3fadc1bf0",
+  "study": "studies/comovement.fat",
+  "study_sha256": "29e36582f0c6ecaade049543a242f88de9b939d2e4d631b2b4d5de350e1a29f7",
+  "summary": "The historical correlation was +0.369 in 9,591 controls. In 594 additional mice the 2021 correlation was -0.156 across three labs. Both years had to be positive. Individual 2022 records are missing.",
+  "title": "Do male and female mice live longer at the same labs in the same years?",
+  "topic": "Longevity"
+}
