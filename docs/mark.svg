@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"><rect width="42" height="42" rx="12" fill="#134d40"/><g fill="none" stroke="#e0f8bb" stroke-width="1.7"><ellipse cx="21" cy="21" rx="15" ry="6" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="15" ry="6" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2.5" fill="#e0f8bb"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" fill="#2344ae">
+  <defs>
+    <g id="page">
+      <path d="M29 56C20 50 10 48 1 49V15c12 3 24 16 28 41Z"/>
+      <path d="M28 42C25 28 18 18 10 13V6C23 13 28 26 28 42Z"/>
+      <path d="M29 28C27 17 24 10 20 7V1C29 8 29 17 29 28Z"/>
+    </g>
+  </defs>
+  <use href="#page"/>
+  <use href="#page" transform="translate(60) scale(-1 1)"/>
+</svg>

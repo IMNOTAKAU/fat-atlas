@@ -1,27 +1,86 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fat Atlas · Biological findings</title>
-<meta name="description" content="Search biological claims, inspect their evidence and reproduce a pinned Fat report.">
-<link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="site.css">
-<script defer src="atlas.js"></script></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fat Atlas · Biological findings</title>
+  <meta name="description" content="Search biological findings checked with Fat. Read each claim, inspect its evidence and reproduce the published report.">
+  <link rel="icon" href="mark.svg?v=2" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css?v=2">
+  <script defer src="atlas.js?v=2"></script>
+</head>
 <body>
-<header><nav><a class="brand" href="./"><img width="33" height="33" src="mark.svg">Fat Atlas</a>
-<div><a href="./">Findings</a><a href="index.json" download="fat-atlas.json">Download index ↓</a><a href="https://github.com/IMNOTAKAU/fat-atlas">GitHub ↗</a></div>
-<a class="action" href="https://github.com/IMNOTAKAU/fat/blob/main/docs/projects.md">Submit a finding <span>↗</span></a></nav></header>
-<main><section id="intro">
-<div class="eyebrow"><i></i> Open research registry</div>
-<h1>Fat Atlas</h1>
-<p>Explore biological findings, trace the evidence behind each claim and reproduce the results yourself.</p>
-<svg id="art" viewBox="0 0 410 222"></svg>
-</section>
-<section id="catalog">
-<div class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
-<input id="query" type="search" placeholder="Search claims, topics, authors or IDs" autocomplete="off"><select id="category"><option value="">All topics</option></select></div>
-<div class="filters"><div id="pills"></div><small id="count"></small></div>
-<div id="results">Fetching the index…</div></section>
-<section id="detail" hidden></section>
-</main>
-<footer><div><b>Fat : Biology :: Lean : Mathematics</b><a href="https://github.com/IMNOTAKAU/fat">Get Fat ↗</a><a href="https://github.com/IMNOTAKAU/fat-atlas#evidence">Verification guide ↗</a></div></footer>
-</body></html>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <filter id="ink" color-interpolation-filters="sRGB">
+      <feComponentTransfer>
+        <feFuncR type="gamma" amplitude="1" exponent="1.65" offset="0"/>
+        <feFuncG type="gamma" amplitude="1" exponent="1.65" offset="0"/>
+        <feFuncB type="gamma" amplitude="1" exponent="1.65" offset="0"/>
+      </feComponentTransfer>
+    </filter>
+    <symbol id="out" viewBox="0 0 16 16"><path d="M3.5 12.5 12.5 3.5m-8 0h8v8"/></symbol>
+    <symbol id="down" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></symbol>
+    <symbol id="back" viewBox="0 0 20 20"><path d="M17 10H3m6-6-6 6 6 6"/></symbol>
+    <symbol id="download" viewBox="0 0 20 20"><path d="M10 2v11M5.5 8.5 10 13l4.5-4.5M3 14v3h14v-3"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.3"/><path d="m15.3 15.3 6 6"/></symbol>
+    <symbol id="link" viewBox="0 0 20 20"><path d="m7 13 6-6M9 5l2-2a4.24 4.24 0 0 1 6 6l-2 2m-4 4-2 2a4.24 4.24 0 0 1-6-6l2-2"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 20 20"><rect x="7" y="7" width="10" height="11" rx="1"/><path d="M3 13V2h10"/></symbol>
+    <symbol id="supported" viewBox="0 0 16 16"><path d="m4.4 8.2 2.2 2.2 4.9-5"/></symbol>
+    <symbol id="contradicted" viewBox="0 0 16 16"><path d="m5.4 5.4 5.2 5.2m0-5.2-5.2 5.2"/></symbol>
+    <symbol id="inconclusive" viewBox="0 0 16 16"><path d="M4.8 8h6.4"/></symbol>
+  </svg>
+
+  <header class="masthead">
+    <a class="brand" href="./"><img width="46" height="46" src="mark.svg?v=2">Fat Atlas</a>
+    <p class="description">An open registry of biological findings checked with <a href="https://github.com/IMNOTAKAU/fat">Fat</a>.</p>
+    <nav>
+      <a href="https://github.com/IMNOTAKAU/fat-atlas#evidence">Evidence guide <svg><use href="#out"/></svg></a>
+      <a href="https://github.com/IMNOTAKAU/fat-atlas">GitHub <svg><use href="#out"/></svg></a>
+      <a class="submit" href="https://github.com/IMNOTAKAU/fat/blob/main/docs/projects.md">Submit a finding <svg><use href="#out"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="loading"></div>
+    <noscript><p>For the complete registry, <a href="index.json">open the JSON index</a>.</p></noscript>
+    <section id="catalog" hidden>
+      <div class="totals">
+        <h1 id="count"></h1>
+        <span id="claim-count"></span>
+      </div>
+      <label class="search">
+        <svg><use href="#search"/></svg>
+        <input id="query" type="search" placeholder="Search claims, authors or IDs" autocomplete="off">
+      </label>
+      <aside id="filters">
+        <section>
+          <h2>Topic</h2>
+          <div id="topics" class="choices"></div>
+          <label class="picker"><select id="category" title="Topic"></select><svg><use href="#down"/></svg></label>
+        </section>
+        <section>
+          <h2>Primary verdict</h2>
+          <div id="verdicts" class="choices"></div>
+          <label class="picker"><select id="status" title="Primary verdict"></select><svg><use href="#down"/></svg></label>
+        </section>
+        <a class="download" href="index.json" download="fat-atlas.json"><svg><use href="#download"/></svg>Download index</a>
+      </aside>
+      <section id="results"></section>
+    </section>
+    <article id="detail" hidden></article>
+  </main>
+
+  <footer>
+    <span>Fat ∶ Biology ∷ Lean ∶ Mathematics</span>
+    <nav>
+      <a href="index.json" download="fat-atlas.json">Download index <svg><use href="#download"/></svg></a>
+      <a href="https://github.com/IMNOTAKAU/fat">Get Fat <svg><use href="#out"/></svg></a>
+      <a href="https://github.com/IMNOTAKAU/fat-atlas#evidence">Evidence guide <svg><use href="#out"/></svg></a>
+      <a href="https://github.com/IMNOTAKAU/fat-atlas">GitHub <svg><use href="#out"/></svg></a>
+      <a href="plates/credits.txt">Illustration credits</a>
+    </nav>
+  </footer>
+</body>
+</html>

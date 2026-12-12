@@ -1,0 +1,17 @@
+The illustrations identify subjects in the index. They are separate from
+the researchers' study records. The site displays them in a blue tint.
+
+mice.png
+Albin Mesnel, Common Mouse (Mus musculus), fig. 180, Mammalia, 1870.
+Public domain.
+https://commons.wikimedia.org/wiki/File:Mammaliatheirva00figu_orig_0465.png
+
+acarbose.png
+Jynto, ball-and-stick model of acarbose, 2011.
+CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Acarbose-3D-balls.png
+
+cell.jpg
+National Cancer Institute, Breast Cancer Cell, 1980. Scanning electron
+micrograph, NCI Visuals Online 1988. Public domain.
+https://commons.wikimedia.org/wiki/File:Breast_cancer_cell_(1).jpg
