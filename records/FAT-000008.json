@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "family-beats-state",
+  "id": "FAT-000008",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "88396ede3fc66d399aec7564e5cb4b9451535674c325e075aeaf9e2c74eec5bc",
+  "revision": "b2d80dbe97a2c5b1f981805a446de5d77dbd922c",
+  "study": "studies/fate.fat",
+  "study_sha256": "368f87a658ebc5bbd903589e352ea24be5091d48debeb727d4e662eb3e89936d",
+  "summary": "Among 212 mouse blood-cell clones, both predictors were informative. The family advantage in AUC was 0.0008 with a 95% interval from -0.0430 to 0.0469. Family observations came two to four days later.",
+  "title": "Does family history predict clone fate better than early gene expression?",
+  "topic": "Cell biology"
+}
