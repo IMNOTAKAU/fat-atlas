@@ -1,0 +1,14 @@
+{
+  "fat": "0.6.0",
+  "focus": "transfer-error",
+  "id": "FAT-000005",
+  "previous": null,
+  "repo": "IMNOTAKAU/fat-labs",
+  "report_sha256": "3269c353eefff88b82911a530094466fd7c0a1bc1b4c2f7b4d54111036e5bc0d",
+  "revision": "7b9258d433111ed690554c25bd680d6891129d15",
+  "study": "studies/transfer.fat",
+  "study_sha256": "caccc9b1773f5b71bb125975632b08c79a48b72cba89d24b16ca9e5a2bfedee2",
+  "summary": "In 134 pairs formed in the same frame, the frozen volume rule reduced mean absolute error from 158 to 135 minutes. Kinship is unknown. This tests transfer within the same study.",
+  "title": "Did the sister-cell timing rule predict breakdown times in a third colony?",
+  "topic": "Cell biology"
+}

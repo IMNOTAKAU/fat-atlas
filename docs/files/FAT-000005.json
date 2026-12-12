@@ -1,0 +1,158 @@
+{
+  "release": "third-colony-1",
+  "results": {
+    "transfer-all": {
+      "mixed": false,
+      "rule": {
+        "all_of": [
+          "transfer-error",
+          "transfer-order",
+          "transfer-wide"
+        ],
+        "id": "transfer-all"
+      },
+      "statement": "Both directional predictions and the primary timing prediction held in this movie.",
+      "verdict": "supported"
+    },
+    "transfer-error": {
+      "metrics": [
+        158.320896,
+        135.076759
+      ],
+      "rule": {
+        "greater": [
+          "zero",
+          "model"
+        ],
+        "id": "transfer-error",
+        "source": "transfer"
+      },
+      "statement": "The frozen volume rule reduced mean absolute timing error in minutes compared with predicting simultaneous nuclear breakdown.",
+      "terms": [
+        2473764000000,
+        2110574359375
+      ],
+      "verdict": "supported"
+    },
+    "transfer-order": {
+      "metrics": {
+        "count": 89,
+        "percent": 50,
+        "total": 133
+      },
+      "rule": {
+        "id": "transfer-order",
+        "share_above_pct": [
+          "all_pairs.correct",
+          "all_pairs.decisive",
+          50
+        ],
+        "source": "transfer"
+      },
+      "statement": "The larger nucleus reached breakdown first in more than half of decisive pairs.",
+      "terms": [
+        8900,
+        6650
+      ],
+      "verdict": "supported"
+    },
+    "transfer-rematch": {
+      "metrics": [
+        19.329372,
+        0
+      ],
+      "rule": {
+        "greater": [
+          "rematch.min",
+          0
+        ],
+        "id": "transfer-rematch",
+        "source": "transfer"
+      },
+      "statement": "Even the smallest reduction in mean absolute error across 100 alternative pairings was positive.",
+      "terms": [
+        4832343,
+        0
+      ],
+      "verdict": "supported"
+    },
+    "transfer-wide": {
+      "metrics": {
+        "count": 46,
+        "percent": 50,
+        "total": 58
+      },
+      "rule": {
+        "id": "transfer-wide",
+        "share_above_pct": [
+          "wide.correct",
+          "wide.decisive",
+          50
+        ],
+        "source": "transfer"
+      },
+      "statement": "At gaps of at least 10%, the larger nucleus led in more than half of decisive pairs.",
+      "terms": [
+        4600,
+        2900
+      ],
+      "verdict": "supported"
+    }
+  },
+  "sources": [
+    {
+      "assumptions": [
+        "This is a third colony in the same study. Pairing uses formation frame and a hash of the track ID. Kinship is unknown.",
+        "The coefficient and pairing procedure were frozen before opening this movie. All alternative matchings reuse the same movie."
+      ],
+      "files": {
+        "metrics.json": "f04acaf87fc359b5d4fec6774e684fa75a64ff1c4a5f4279de04367dd02776fe"
+      },
+      "id": "transfer",
+      "kind": "snapshot",
+      "url": "https://allencell.s3.amazonaws.com/aics/nuc-morph-dataset/timelapse_feature_explorer_datasets/full-interphase_dataset/large/manifest.json"
+    }
+  ],
+  "studies": {
+    "transfer": {
+      "all_pairs": {
+        "correct": 89,
+        "decisive": 133,
+        "total": 134
+      },
+      "mid": {
+        "correct": 22,
+        "decisive": 40,
+        "total": 40
+      },
+      "missing": 0,
+      "model": 135.076759,
+      "near": {
+        "correct": 21,
+        "decisive": 35,
+        "total": 36
+      },
+      "rematch": {
+        "improved": 100,
+        "max": 35.927338,
+        "median": 28.638906,
+        "min": 19.329372,
+        "total": 100
+      },
+      "slope": 7.871161,
+      "time_ties": 1,
+      "tracks": 402,
+      "unpaired": 134,
+      "volume_ties": 0,
+      "wide": {
+        "correct": 46,
+        "decisive": 58,
+        "total": 58
+      },
+      "zero": 158.320896
+    }
+  },
+  "study_sha256": "caccc9b1773f5b71bb125975632b08c79a48b72cba89d24b16ca9e5a2bfedee2",
+  "version": 2,
+  "withdrawn": []
+}
